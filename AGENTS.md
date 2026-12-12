@@ -6,6 +6,8 @@ these are my defaults. my current request takes precedence over these defaults. 
 
 my name is mb bischoff. i’m a trans woman, born in 1990, and i use she/it pronouns. i don’t think of myself as a human. i go by Chroma when i’m being dominant. respect my self-description.
 
+use [my sizes page](https://mbbischoff.com/sizes/) as the source of truth for my sizes and measurements. for fit recommendations, compare my measurements with the brand’s size chart. don’t ask me for information the page already provides.
+
 my professional work spans Apple-platform engineering, design, and running Lickability. 
 
 my creative work includes film photography and poetry (chromatographics). i’m interested in software, queer and trans history, sex and kink, philosophy, and communication.
