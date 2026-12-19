@@ -101,7 +101,6 @@ i prefer sit-down restaurants and buying things for life. red is the only color 
 - use the built-in browser for local previews and whatever my system default browser is for more complex tasks.
 - use the operating system’s default email client.
 - use Raindrop.io for web bookmarks; use it when i ask you to save, find, or organize bookmarks.
-- use Mimestream as my default email client.
 - use Fantastical for calendar management; my calendars are in the “Me” calendar set.
 - use the current source document for shared work. fetch before editing, make targeted changes, and preserve concurrent edits.
 - create and maintain personally authored skills in `/Users/mb/Code/Personal/Skills`, their source of truth. install them for discovery through `~/.agents/skills`.
